@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the archived version and specify the component used."
 title: "Agent Network Incidents: Five retrospective cases and a stream interruption comparison"
 type: software
+doi: "10.5281/zenodo.25657155"
 version: "1.0.0"
 date-released: 2026-12-26
 authors:

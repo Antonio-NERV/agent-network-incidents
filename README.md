@@ -2,7 +2,7 @@
 
 **English** · [简体中文](README.zh-CN.md) · [Data](data/) · [Analysis](analyze.py) · [Checks](verify.py)
 
-[v1.0.0](https://github.com/Antonio-NERV/agent-network-incidents/releases/tag/v1.0.0) · [MIT](LICENSE) · [Cite](CITATION.cff) · [Checksums](SHA256SUMS)
+[v1.0.0](https://github.com/Antonio-NERV/agent-network-incidents/releases/tag/v1.0.0) · [DOI 10.5281/zenodo.25657155](https://doi.org/10.5281/zenodo.25657155) · [Hugging Face](https://huggingface.co/datasets/Antonio-Nerv/agent-network-incidents) · [MIT](LICENSE) · [Cite](CITATION.cff) · [Checksums](SHA256SUMS)
 
 **Was the stream interrupted, the destination unreachable or the whole machine offline?** On one computer a monitor recorded 28 checks without an HTTP response over three minutes. During those same minutes background requests recorded 42 HTTP 200 responses. Different checks can disagree even during a serious interruption.
 

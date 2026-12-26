@@ -2,7 +2,7 @@
 
 [English](README.md) · **简体中文** · [脱敏数据](data/) · [分析脚本](analyze.py) · [校验脚本](verify.py)
 
-[v1.0.0](https://github.com/Antonio-NERV/agent-network-incidents/releases/tag/v1.0.0) · [MIT](LICENSE) · [引用](CITATION.cff) · [文件校验](SHA256SUMS)
+[v1.0.0](https://github.com/Antonio-NERV/agent-network-incidents/releases/tag/v1.0.0) · [DOI 10.5281/zenodo.25657155](https://doi.org/10.5281/zenodo.25657155) · [Hugging Face](https://huggingface.co/datasets/Antonio-Nerv/agent-network-incidents) · [MIT](LICENSE) · [引用](CITATION.cff) · [文件校验](SHA256SUMS)
 
 **究竟是回答断了、目标服务不可达，还是整台电脑都断网了？** 同一台电脑上，一个监控器在三分钟内有 28 次检查没收到 HTTP 响应。同时，后台请求仍记录了 42 次 HTTP 200。判断影响范围时，先分清每个检查测量的是什么。
 
