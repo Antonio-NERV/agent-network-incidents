@@ -1,0 +1,21 @@
+{
+  "title": "Agent Network Incidents: Five retrospective cases and a stream interruption comparison",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Network Observatory"
+    }
+  ],
+  "access_right": "open",
+  "license": "mit",
+  "keywords": [
+    "network-measurement",
+    "reliability",
+    "observability",
+    "python",
+    "incident-analysis",
+    "dataset"
+  ],
+  "description": "Six tables and an offline analysis of five historical incidents and a separate comparison. One four-path window showed no successful path in 23 of 31 rounds. During the comparison, three stream ends followed three complete seconds with no routing rows for the tracked target. The collection flags 31 reused rounds and distinguishes observations, missing controls and unresolved causes. Bilingual documentation in English and Chinese. Published under the project pseudonym Network Observatory. OpenAI Codex assisted with preparation, programming, testing and translation. No live experiments were performed for this release."
+}

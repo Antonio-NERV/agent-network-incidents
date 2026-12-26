@@ -1,0 +1,10 @@
+case_id,window,phase,original_window,first_end_s,last_end_s,longest_none_rounds,gateway_got,gateway_sent
+B,B1,primary,1,0,951,0,,
+B,B2,primary,1,1778,2139,9,,
+C,C1,primary,1,0,27167,602,,
+D,D0,before,0,-938,-78,0,160,160
+D,D1,primary,1,0,1345,9,246,248
+D,D2,after,0,1373,1459,0,24,24
+E,E0,before,1,-4095,-68,0,719,720
+E,E1,primary,1,0,995,8,184,184
+E,E2,after,0,1018,1199,0,40,40

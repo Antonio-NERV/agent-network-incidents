@@ -1,0 +1,7 @@
+case_id,cohort,evidence_group,observed,unresolved
+A,review,cross,mixed_reachability,path_or_relay
+B,review,cross,selective_then_shared,path_or_endpoint
+C,review,cross,instance_alarm,trigger_and_recovery
+D,review,cross,intermittent,fault_location
+E,review,cross,partial_udp_success,fault_location
+F,contrast,time,stream_end_cluster,underlying_sessions

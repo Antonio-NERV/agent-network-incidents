@@ -1,0 +1,6 @@
+start_s,stop_s,target_tcp,all_tcp,auxiliary_tcp,status_200,status_502,status_504,stream_eof,first_retry
+-17,-3,5,15,0,5,0,0,0,0
+-3,0,0,1,0,0,0,0,0,0
+0,3,6,15,0,3,1,0,3,3
+3,14,6,24,14,1,2,0,0,0
+14,43,23,49,0,9,0,0,0,0
